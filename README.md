@@ -86,13 +86,13 @@ Python-based attendance system using OpenCV, CNN, and Haar Cascade for automated
 
 ## 📊 GitHub Stats
 
-```md
+
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rakeshh-31&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rakeshh-31&layout=compact&theme=tokyonight)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Rakeshh-31&theme=tokyonight)
-```
+
 
 ---
 
@@ -106,9 +106,9 @@ Python-based attendance system using OpenCV, CNN, and Haar Cascade for automated
 
 ## ✨ Profile Visitor Counter
 
-```md
+
 ![](https://komarev.com/ghpvc/?username=Rakeshh-31&color=blue)
-```
+
 
 ---
 
